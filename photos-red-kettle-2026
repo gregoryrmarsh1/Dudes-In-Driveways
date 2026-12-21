@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Operation Red Kettle 2026 | Dudes in Driveways</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .red-kettle-recap {
+      max-width: 850px;
+      margin: 1.5rem auto 2.5rem;
+      line-height: 1.8;
+    }
+
+    .red-kettle-recap h2 {
+      margin-top: 2rem;
+    }
+
+    .red-kettle-recap h3 {
+      margin-top: 1.75rem;
+    }
+
+    .red-kettle-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin: 2rem 0 3rem;
+    }
+
+    .red-kettle-photo {
+      margin: 0;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .red-kettle-photo img {
+      display: block;
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .red-kettle-photo figcaption {
+      padding: 1rem;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .red-kettle-back {
+      margin: 2rem 0;
+    }
+
+    @media (max-width: 600px) {
+      .red-kettle-gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .red-kettle-photo img {
+        height: auto;
+        max-height: 500px;
+        object-fit: contain;
+        background: #111;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ==================== HEADER ==================== -->
+
+<header>
+  <div class="container nav-wrapper">
+
+    <a class="logo" href="index.html">
+      <img
+        src="images/dudes_shield.png"
+        alt="Dudes in Driveways shield logo"
+      >
+      <span>Dudes in Driveways</span>
+    </a>
+
+    <button
+      class="nav-toggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="past-events.html">Past Events</a></li>
+        <li><a href="chat.html">Chat</a></li>
+        <li><a href="start-event.html">Start Your Own</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- ==================== MAIN CONTENT ==================== -->
+
+<main
+  class="container"
+  style="padding-top:2rem; padding-bottom:3rem;"
+>
+
+  <div class="section-header">
+
+    <h1>Operation Red Kettle</h1>
+
+    <p>December 16, 2026 · Cornell's Grocery Market · Huron, Ohio</p>
+
+  </div>
+
+
+  <!-- ==================== PHOTO GALLERY ==================== -->
+
+  <div class="red-kettle-gallery">
+
+    <!-- PHOTO 1 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-01.jpg"
+        alt="Dudes and Dudettes wearing festive hats and ringing bells"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>Mission Accomplished!</strong>
+        The Operation Red Kettle crew in full holiday
+        attire. Some questionable fashion decisions
+        were made for a very good cause.
+      </figcaption>
+    </figure>
+
+
+    <!-- PHOTO 2 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-02.jpg"
+        alt="Volunteers outside Cornell's with Christmas lights and an inflatable pig"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>Christmas at Cornell's.</strong>
+        Bells, Christmas music, disco lights,
+        and an inflatable pig. Your average
+        Salvation Army kettle this was not.
+      </figcaption>
+    </figure>
+
+
+    <!-- PHOTO 3 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-03.jpg"
+        alt="Salvation Army red kettle and sign decorated with Christmas lights"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>Doing the Most Good.</strong>
+        Every donation collected supports
+        our neighbors right here in Huron.
+      </figcaption>
+    </figure>
+
+
+    <!-- PHOTO 4 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-04.jpg"
+        alt="Dudes in Driveways shield displayed at the fundraiser"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>Representing the Dudes.</strong>
+        Our driveway adventures took us
+        somewhere a little different this month,
+        all in the spirit of giving back.
+      </figcaption>
+    </figure>
+
+
+    <!-- PHOTO 5 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-05.jpg"
+        alt="Salvation Army kettle with an inflatable Christmas pig in the background"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>The Official Christmas Pig.</strong>
+        Every successful fundraising operation
+        needs a mascot. Apparently, ours is a pig.
+      </figcaption>
+    </figure>
+
+
+    <!-- PHOTO 6 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-06.jpg"
+        alt="Group selfie with volunteers wearing Christmas hats and lights"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>Holiday Headquarters.</strong>
+        The Dudes and Dudettes settle in for
+        an evening of bell ringing, conversation,
+        and Christmas cheer.
+      </figcaption>
+    </figure>
+
+
+    <!-- PHOTO 7 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-07.jpg"
+        alt="Volunteers gathering beneath colorful rotating disco lights"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>Disco Christmas.</strong>
+        Because apparently a simple string
+        of Christmas lights wasn't enough.
+      </figcaption>
+    </figure>
+
+
+    <!-- PHOTO 8 -->
+
+    <figure class="red-kettle-photo">
+      <img
+        src="images/red-kettle-08.jpg"
+        alt="Volunteers preparing their festive Christmas hats"
+        loading="lazy"
+      >
+
+      <figcaption>
+        <strong>Official Holiday Uniforms.</strong>
+        Santa hats, reindeer antlers, and
+        a complete disregard for looking
+        like respectable adults.
+      </figcaption>
+    </figure>
+
+  </div>
+
+
+  <!-- ==================== EVENT RECAP ==================== -->
+
+  <div class="red-kettle-recap">
+
+    <h2>Two Hours. One Kettle. A Whole Lot of Generosity.</h2>
+
+    <p>
+      For our final gathering of 2026, the Dudes
+      and Dudettes traded their usual driveway
+      gathering for an evening of giving back
+      to the Huron community.
+    </p>
+
+    <p>
+      On Wednesday, December 16, we took over
+      the Salvation Army bell-ringing shift
+      outside Cornell's Grocery Market from
+      6:00 to 8:00 PM.
+    </p>
+
+    <p>
+      The mission was simple: raise money for
+      our community, spread some Christmas cheer,
+      and enjoy a little time together before
+      the holidays.
+    </p>
+
+    <p>
+      Of course, simply ringing bells wasn't
+      quite enough for the Dudes.
+    </p>
+
+
+    <h3>Not Your Average Bell Ringers</h3>
+
+    <p>
+      Operation Red Kettle came complete with
+      Christmas music, rotating disco lights,
+      illuminated necklaces, Santa hats,
+      reindeer antlers, and even an inflatable
+      Christmas pig.
+    </p>
+
+    <p>
+      We transformed the entrance of Cornell's
+      into our own little Christmas celebration.
+      What started as a volunteer opportunity
+      became a festive gathering of friends
+      and family, all working toward a common goal.
+    </p>
+
+    <p>
+      Apparently, the Dudes are incapable of
+      organizing anything without turning it
+      into some sort of party.
+    </p>
+
+
+    <h3>Our Annual Gift-Giving Adventure</h3>
+
+    <p>
+      Rather than exchanging Christmas gifts
+      with one another, we wanted our December
+      gathering to be about giving something
+      back to the community we call home.
+    </p>
+
+    <p>
+      Friends, family members, neighbors,
+      and shoppers were encouraged to stop by,
+      say hello, and contribute whatever they
+      could to our red kettle.
+    </p>
+
+    <p>
+      The best part?
+      <strong>Every dollar raised stays right here
+      in Huron.</strong>
+    </p>
+
+    <p>
+      Donations support the Salvation Army's
+      Huron Service Unit, helping local
+      individuals and families facing
+      financial hardships.
+    </p>
+
+    <p>
+      From utility bills and housing expenses
+      to school fees and necessary car repairs,
+      these contributions help make a difference
+      in the lives of our neighbors.
+    </p>
+
+
+    <h3>More Than Just the Dudes</h3>
+
+    <p>
+      This month's gathering was an opportunity
+      to include the Dudettes and family members
+      in one of our monthly adventures.
+    </p>
+
+    <p>
+      Whether ringing bells, bringing decorations,
+      spreading the word, making a donation,
+      or simply stopping by to spend time together,
+      everyone had an opportunity to contribute.
+    </p>
+
+    <p>
+      It was a reminder that giving back doesn't
+      have to be complicated, and it certainly
+      doesn't have to be boring.
+    </p>
+
+
+    <h3>Thank You, Huron!</h3>
+
+    <p>
+      A huge thank-you to everyone who stopped
+      by Cornell's, donated to the red kettle,
+      volunteered their time, or helped spread
+      the word about Operation Red Kettle.
+    </p>
+
+    <p>
+      We'd also like to thank Cornell's Grocery
+      Market and the Salvation Army's Huron
+      Service Unit for providing us with the
+      opportunity to serve our community.
+    </p>
+
+    <p>
+      Special thanks to Roxanne for helping
+      coordinate our bell-ringing adventure.
+    </p>
+
+
+    <h3>That's a Wrap on 2026!</h3>
+
+    <p>
+      From our adventures throughout the year
+      to our final evening of giving back,
+      2026 was another great year of friendship,
+      laughter, new experiences, and occasionally
+      questionable ideas.
+    </p>
+
+    <p>
+      Operation Red Kettle was a fitting way
+      to close out the year and, hopefully,
+      the beginning of a new annual
+      Dudes in Driveways Christmas tradition.
+    </p>
+
+    <p>
+      <strong>
+        Two hours. One kettle. A whole lot of generosity.
+      </strong>
+    </p>
+
+    <p>
+      <strong>Mission accomplished.</strong>
+    </p>
+
+    <p>
+      Merry Christmas and Happy New Year
+      from the Dudes and Dudettes!
+    </p>
+
+  </div>
+
+
+  <!-- ==================== RETURN LINK ==================== -->
+
+  <p class="red-kettle-back">
+    <a href="past-events.html">
+      ← Back to Past Events
+    </a>
+  </p>
+
+</main>
+
+
+<!-- ==================== FOOTER ==================== -->
+
+<footer>
+
+  <p>
+    &copy; <span id="current-year"></span>
+    Dudes in Driveways. All rights reserved.
+  </p>
+
+  <p>
+    Website created by community volunteers.
+  </p>
+
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
